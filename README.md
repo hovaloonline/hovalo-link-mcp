@@ -2,6 +2,18 @@
 
 Public client configuration and a read-only connection check for [HOVALO Link](https://hovalolink.ru/). This repository does not contain the device agent, server, private DirectLink profiles, or an installer. Publishing the client does not grant access to any device.
 
+## Install in OpenCode 2
+
+Open **Add plugin** and paste:
+
+```text
+github:hovaloonline/hovalo-link-mcp
+```
+
+Set `HOVALO_LINK_MCP_TOKEN` in the OpenCode server environment, then restart the server to apply it. The plugin registers the `hovalo-link` MCP entry but leaves it disabled without a token. It does not replace an existing entry with the same name. The package installs no dependencies, runs no install scripts, and does not dispatch device commands.
+
+OpenCode 1 and Hermes do not use this package format; for Hermes see the native MCP settings below.
+
 ## Connect
 
 Use the HOVALO Link HTTPS MCP endpoint `https://hovalolink.ru/mcp`. An authorized HOVALO Link token is required. Start with a separate token limited to reading a test device. Put it in the local environment as `HOVALO_LINK_MCP_TOKEN`; never commit it or paste it into a chat. Restart your client after setting the variable.

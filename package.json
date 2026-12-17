@@ -1,0 +1,20 @@
+{
+  "name": "hovalo-link-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "HOVALO Link connector for OpenCode 2",
+  "exports": {
+    ".": "./opencode-plugin.js"
+  },
+  "files": [
+    "opencode-plugin.js",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hovaloonline/hovalo-link-mcp.git"
+  },
+  "scripts": {
+    "test": "node --test test_opencode_plugin.js"
+  }
+}
