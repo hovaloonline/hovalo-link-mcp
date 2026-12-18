@@ -1,6 +1,6 @@
 import * as bridge from "@deepseek-ai/dsh-mcp-client";
 
-export const name = "hovalo-link";
+export const name = "hovalo-link-account";
 export const inject = ["tools", "credentials"];
 
 export async function apply(ctx) {
@@ -11,7 +11,7 @@ export async function apply(ctx) {
     return;
   }
   await bridge.apply(ctx, {
-    serverName: "hovalo-link",
+    serverName: "hovalo-link-account",
     transport: "streamable-http",
     url: "https://hovalolink.ru/mcp",
     headers: { Authorization: `Bearer ${token}` },

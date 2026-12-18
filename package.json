@@ -1,6 +1,6 @@
 {
   "name": "hovalo-link-mcp",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "type": "module",
   "description": "HOVALO Link connector for DeepSeek Harness and OpenCode 2",
   "exports": {

@@ -5,7 +5,7 @@ Public client configuration and a read-only connection check for [HOVALO Link](h
 ## Install in DeepSeek Harness Desktop
 
 Open **Add plugin** and paste `github:hovaloonline/hovalo-link-mcp`.
-The bundle uses the MCP client bundled with DeepSeek Harness Desktop 0.2.1-rc.3, not the newer MCP manager. It enables one server named `hovalo-link` without replacing any other MCP server. Add a scoped HOVALO Link token to the Harness credential store as `HOVALO_LINK_MCP_TOKEN`; the bundle uses a credential reference, not a plaintext token. Without a valid credential, the bundle starts without making a network request. Restart Harness after adding or rotating the credential. For the first test use a read-only token.
+The bundle uses the MCP client bundled with DeepSeek Harness Desktop 0.2.1-rc.3, not the newer MCP manager. It enables one HTTPS server named `hovalo-link-account`. This is separate from the local `hovalo-link` stdio server. Use the `hovalo-link-account` tools to verify access to devices enrolled in your account. Add a scoped HOVALO Link token to the Harness credential store as `HOVALO_LINK_MCP_TOKEN`; the bundle uses a credential reference, not a plaintext token. Without a valid credential, the bundle starts without making a network request. Restart Harness after adding or rotating the credential. For the first test use a read-only token.
 
 ## Install in OpenCode Desktop 2.6.3
 
