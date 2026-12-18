@@ -1,8 +1,8 @@
 {
   "name": "hovalo-link-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "type": "module",
-  "description": "HOVALO Link connector for OpenCode 2",
+  "description": "HOVALO Link connector for DeepSeek Harness and OpenCode 2",
   "exports": {
     ".": "./opencode-plugin.js",
     "./gui-experimental": "./gui/plugin.toml"
@@ -10,7 +10,8 @@
   "files": [
     "opencode-plugin.js",
     "README.md",
-    "gui"
+    "gui",
+    "dsh"
   ],
   "repository": {
     "type": "git",
@@ -18,5 +19,10 @@
   },
   "scripts": {
     "test": "node --test test_opencode_plugin.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./dsh/cordis.patch.yml"
+    }
   }
 }

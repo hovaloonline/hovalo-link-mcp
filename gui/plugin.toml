@@ -1,6 +1,6 @@
 id = "hovalo-link-mcp"
 name = "HOVALO Link"
-version = "0.1.1"
+version = "0.1.2"
 contract = "1.20"
 description = "Connection help for the HOVALO Link MCP server"
 entry = "init.js"

@@ -1,0 +1,10 @@
+- insert:
+    - id: mcp-server-hovalo-link
+      name: '@deepseek-ai/dsh-mcp-manager/server'
+      config:
+        serverName: hovalo-link
+        transport: streamable-http
+        url: https://hovalolink.ru/mcp
+        headers:
+          Authorization: 'Bearer ${credential:HOVALO_LINK_MCP_TOKEN}'
+        toolLoading: on-demand
