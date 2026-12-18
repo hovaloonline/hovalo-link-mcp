@@ -1,4 +1,4 @@
 - insert:
     - id: mcp-server-hovalo-link
       name: ./register.js
-      inject: [mcpManager]
+      inject: [tools, credentials]

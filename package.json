@@ -1,6 +1,6 @@
 {
   "name": "hovalo-link-mcp",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "type": "module",
   "description": "HOVALO Link connector for DeepSeek Harness and OpenCode 2",
   "exports": {
@@ -23,6 +23,14 @@
   "dsh": {
     "bundle": {
       "patch": "./dsh/cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-mcp-client": "0.2.1-rc.3"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/dsh-mcp-client": {
+      "optional": true
     }
   }
 }
