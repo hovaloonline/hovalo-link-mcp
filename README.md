@@ -2,13 +2,15 @@
 
 Public client configuration and a read-only connection check for [HOVALO Link](https://hovalolink.ru/). This repository does not contain the device agent, server, private DirectLink profiles, or an installer. Publishing the client does not grant access to any device.
 
-## Install in OpenCode 2
+## Install in OpenCode Desktop 2.6.3
 
 Open **Add plugin** and paste:
 
 ```text
 github:hovaloonline/hovalo-link-mcp
 ```
+
+The command **HOVALO Link: Connection help** opens a session-side panel with setup instructions. The panel does not request permissions or make network calls.
 
 Set `HOVALO_LINK_MCP_TOKEN` in the OpenCode server environment, then restart the server to apply it. The plugin registers the `hovalo-link` MCP entry but leaves it disabled without a token. It does not replace an existing entry with the same name. The package installs no dependencies, runs no install scripts, and does not dispatch device commands.
 
